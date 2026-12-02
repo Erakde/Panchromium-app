@@ -1,5 +1,7 @@
 # Panchromium
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24736260.svg)](https://doi.org/10.5281/zenodo.24736260)
+
 A crystal structure viewer in Python to create publication-quality figures in Blender.
 
 In 1801 Andrés Manuel del Río found a new element in a Mexican
@@ -67,7 +69,17 @@ been tested yet. Please report problems and ideas on the Issues page.
 
 Written in Python. Developed in VS Code with the help of an AI coding assistant.
 
+## How to cite
+
+If you use Panchromium in your work, please cite it as:
+
+> Carrillo-Aravena, E. Panchromium (v0.1.1). DOI: [10.5281/zenodo.24736260](https://doi.org/10.5281/zenodo.24736260)
+
+Write the version you used. The DOI always leads to the latest version on Zenodo, where each
+version also has a DOI of its own. The "Cite this repository" button on GitHub gives the same
+citation in APA and BibTeX.
+
 ## Licence
 
 MIT, see `LICENSE` and `NOTICE`. If you use Panchromium, keep the copyright
-notice, and please cite it using `CITATION.cff`.
+notice, and please cite it as shown above.

@@ -1,10 +1,11 @@
 cff-version: 1.2.0
 message: >-
   If you use Panchromium in your work, please cite it as:
-  Carrillo-Aravena, E. Panchromium (version used). DOI given below.
+  Carrillo-Aravena, E. Panchromium (version used). DOI: 10.5281/zenodo.24736260
 title: "Panchromium"
 version: 0.1.1
 date-released: 2026-12-02
+doi: 10.5281/zenodo.24736260
 license: MIT
 type: software
 repository-code: "https://github.com/Erakde/Panchromium-app"
