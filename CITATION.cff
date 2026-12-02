@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: >-
+  If you use Panchromium in your work, please cite it as:
+  Carrillo-Aravena, E. Panchromium (version used). DOI given below.
+title: "Panchromium"
+version: 0.1.1
+date-released: 2026-12-02
+license: MIT
+type: software
+repository-code: "https://github.com/Erakde/Panchromium-app"
+url: "https://github.com/Erakde/Panchromium-app"
+abstract: >-
+  Desktop crystal structure viewer: reads CIF files, builds unit cells,
+  molecules, bonds and coordination polyhedra, and exports
+  publication-quality scenes to Blender for rendering.
+keywords:
+  - crystallography
+  - CIF
+  - crystal structure
+  - visualization
+  - Blender
+authors:
+  - family-names: "Carrillo-Aravena"
+    given-names: "Eduardo"
+    orcid: "https://orcid.org/0009-0009-5293-7456"
+    email: "panchromium@proton.me"

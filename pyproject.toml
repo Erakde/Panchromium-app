@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "panchromium"
+version = "0.1.1"
+description = "Crystal structure viewer: CIF in, supercells, bonds and coordination polyhedra, Blender out."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Eduardo Carrillo-Aravena" }]
+license-files = ["LICENSE", "NOTICE"]
+keywords = ["crystallography", "CIF", "visualization", "crystal structure", "Blender"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Chemistry",
+    "Topic :: Scientific/Engineering :: Visualization",
+]
+dependencies = [
+    "gemmi",
+    "numpy",
+    "scipy",
+    "pyvista",
+    "pyvistaqt",
+    "PySide6",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+panchromium = "panchromium.gui.main_window:main"
+
+[tool.setuptools.packages.find]
+include = ["panchromium*"]
+
+[tool.setuptools.package-data]
+panchromium = ["assets/*.ico"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

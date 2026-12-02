@@ -1,0 +1,7 @@
+gemmi
+numpy
+scipy
+pyvista
+pyvistaqt
+PySide6
+pytest

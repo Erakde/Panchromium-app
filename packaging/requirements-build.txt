@@ -1,0 +1,12 @@
+# What the Windows build needs (build.ps1 installs this into packaging/.build-venv).
+# Same as ../requirements.txt, except:
+#  - PySide6-Essentials instead of PySide6: the app only uses QtCore, QtGui and QtWidgets,
+#    and the full PySide6 adds ~400 MB (web browser engine, 3D, multimedia...) we don't need.
+#  - no pytest; PyInstaller added.
+gemmi
+numpy
+scipy
+pyvista
+pyvistaqt
+PySide6-Essentials
+pyinstaller

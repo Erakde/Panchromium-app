@@ -1,0 +1,464 @@
+ 
+data_.\Thiomorpholine
+ 
+_audit_creation_method            'SHELXL-2014/7'
+_shelx_SHELXL_version_number      '2014/7'
+_chemical_name_systematic         'N-(thiomorpholine-4-carbothioyl)benzamide'
+_chemical_formula_moiety          ?
+_chemical_formula_sum
+ 'C12 H14 N2 O S2' 
+_chemical_formula_weight          266.37
+
+loop_
+ _atom_type_symbol
+ _atom_type_description
+ _atom_type_scat_dispersion_real
+ _atom_type_scat_dispersion_imag
+ _atom_type_scat_source
+ 'C'  'C'   0.0033   0.0016
+ 'International Tables Vol C Tables 4.2.6.8 and 6.1.1.4'
+ 'H'  'H'   0.0000   0.0000
+ 'International Tables Vol C Tables 4.2.6.8 and 6.1.1.4'
+ 'N'  'N'   0.0061   0.0033
+ 'International Tables Vol C Tables 4.2.6.8 and 6.1.1.4'
+ 'O'  'O'   0.0106   0.0060
+ 'International Tables Vol C Tables 4.2.6.8 and 6.1.1.4'
+ 'S'  'S'   0.1246   0.1234
+ 'International Tables Vol C Tables 4.2.6.8 and 6.1.1.4'
+ 
+_space_group_crystal_system       triclinic
+_space_group_IT_number            2
+_space_group_name_H-M_alt         'P -1'
+_space_group_name_Hall            '-P 1'
+ 
+_shelx_space_group_comment
+;
+The symmetry employed for this shelxl refinement is uniquely defined
+by the following loop, which should always be used as a source of
+symmetry information in preference to the above space-group names.
+They are only intended as comments.
+;
+ 
+loop_
+ _space_group_symop_operation_xyz
+ 'x, y, z'
+ '-x, -y, -z'
+ 
+_cell_length_a                    5.5869(2)
+_cell_length_b                    10.6077(3)
+_cell_length_c                    10.6794(3)
+_cell_angle_alpha                 100.135(2)
+_cell_angle_beta                  94.915(2)
+_cell_angle_gamma                 95.358(2)
+_cell_volume                      616.93(3)
+_cell_formula_units_Z             2
+_cell_measurement_temperature     100(2)
+_cell_measurement_reflns_used     9968
+_cell_measurement_theta_min       4.991
+_cell_measurement_theta_max       72.617
+ 
+_exptl_crystal_description        prism
+_exptl_crystal_colour             colorless
+_exptl_crystal_density_diffrn     1.434          
+_exptl_crystal_F_000              280
+_exptl_crystal_size_max           0.120
+_exptl_crystal_size_mid           0.091
+_exptl_crystal_size_min           0.059
+_exptl_absorpt_coefficient_mu     0.416
+_shelx_estimated_absorpt_T_min    0.952
+_shelx_estimated_absorpt_T_max    0.976
+_exptl_absorpt_correction_type    'multi-scan'
+_exptl_absorpt_correction_T_min   0.7136
+_exptl_absorpt_correction_T_max   0.7471
+_exptl_absorpt_process_details      
+;
+multi-scan absorption correction perfomed in SADABS-2016/2:
+(Krause, L., Herbst-Irmer, R., Sheldrick G.M. & Stalke D.,
+ J. Appl. Cryst. 48 (2015) 3-10).
+;
+_diffrn_radiation_probe           x-ray
+_diffrn_ambient_temperature       100(2)
+_diffrn_radiation_wavelength      0.71073
+_diffrn_radiation_type            MoK\a
+_diffrn_source                    'fine-focus sealed tube'
+_diffrn_measurement_device        '\k-geometry diffractometer'
+_diffrn_measurement_device_type   'Bruker APEX-II CCD'
+_diffrn_measurement_method        '\f and \w scans'
+_diffrn_radiation_monochromator   graphite
+_diffrn_reflns_number             32731
+_diffrn_reflns_av_unetI/netI      0.0186
+_diffrn_reflns_av_R_equivalents   0.0255
+_diffrn_reflns_limit_h_min        -9
+_diffrn_reflns_limit_h_max        9
+_diffrn_reflns_limit_k_min        -17
+_diffrn_reflns_limit_k_max        17
+_diffrn_reflns_limit_l_min        -17
+_diffrn_reflns_limit_l_max        17
+_diffrn_reflns_theta_min          1.948
+_diffrn_reflns_theta_max          36.376
+_diffrn_reflns_theta_full         25.242
+_diffrn_measured_fraction_theta_max   0.999
+_diffrn_measured_fraction_theta_full  1.000
+_diffrn_reflns_Laue_measured_fraction_max    0.999
+_diffrn_reflns_Laue_measured_fraction_full   1.000
+_diffrn_reflns_point_group_measured_fraction_max   0.999
+_diffrn_reflns_point_group_measured_fraction_full  1.000
+_reflns_number_total              6001
+_reflns_number_gt                 5197
+_reflns_threshold_expression      'I > 2\s(I)'
+_reflns_Friedel_coverage          0.000
+_reflns_Friedel_fraction_max      .
+_reflns_Friedel_fraction_full     .
+ 
+_reflns_special_details
+;
+ Reflections were merged by SHELXL according to the crystal
+ class for the calculation of statistics and refinement.
+ 
+ _reflns_Friedel_fraction is defined as the number of unique
+ Friedel pairs measured divided by the number that would be
+ possible theoretically, ignoring centric projections and
+ systematic absences.
+;
+ 
+_computing_data_collection        'Bruker APEX3 v2017.3-0 (Bruker, USA, 2017)'
+_computing_cell_refinement        'Bruker SAINT V8.38A'
+_computing_data_reduction         'Bruker SAINT V8.38A'
+_computing_structure_solution     'SHELXT 2014/5 (Sheldrick, 2014)'
+_computing_structure_refinement   'SHELXL-2014/7 (Sheldrick, 2014)'
+_computing_molecular_graphics     'OLEX2 v1.3 (Dolomanov et. al., 2009)'
+_computing_publication_material   'DIAMOND v4.6.8'
+_refine_special_details           ?
+_refine_ls_structure_factor_coef  Fsqd
+_refine_ls_matrix_type            full
+_refine_ls_weighting_scheme       calc
+_refine_ls_weighting_details
+'w=1/[\s^2^(Fo^2^)+(0.0300P)^2^+0.3000P] where P=(Fo^2^+2Fc^2^)/3'
+_atom_sites_solution_primary      dual
+_atom_sites_solution_secondary    difmap
+_atom_sites_solution_hydrogens    mixed
+_refine_ls_hydrogen_treatment     mixed
+_refine_ls_extinction_method      none
+_refine_ls_extinction_coef        .
+_refine_ls_number_reflns          6001
+_refine_ls_number_parameters      158
+_refine_ls_number_restraints      0
+_refine_ls_R_factor_all           0.0335
+_refine_ls_R_factor_gt            0.0266
+_refine_ls_wR_factor_ref          0.0675
+_refine_ls_wR_factor_gt           0.0638
+_refine_ls_goodness_of_fit_ref    0.924
+_refine_ls_restrained_S_all       0.924
+_refine_ls_shift/su_max           0.002
+_refine_ls_shift/su_mean          0.000
+ 
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_U_iso_or_equiv
+ _atom_site_adp_type
+ _atom_site_occupancy
+ _atom_site_site_symmetry_order  
+ _atom_site_calc_flag
+ _atom_site_refinement_flags_posn
+ _atom_site_refinement_flags_adp
+ _atom_site_refinement_flags_occupancy
+ _atom_site_disorder_assembly
+ _atom_site_disorder_group
+S1 S 0.35145(3) 0.67590(2) 0.02806(2) 0.01177(4) Uani 1 1 d . . . . .
+C1 C 0.19780(11) 0.60818(6) 0.13310(6) 0.00893(10) Uani 1 1 d . . . . .
+O1 O 0.30916(10) 0.51308(5) 0.36358(5) 0.01357(9) Uani 1 1 d . . . . .
+N1 N 0.23737(11) 0.48219(6) 0.14465(6) 0.00989(9) Uani 1 1 d . . . . .
+H1 H 0.303(2) 0.4435(12) 0.0808(12) 0.020(3) Uiso 1 1 d . . . . .
+S2 S -0.18645(4) 0.82524(2) 0.43434(2) 0.01661(4) Uani 1 1 d . . . . .
+C2 C 0.29927(12) 0.44275(6) 0.25957(6) 0.00997(10) Uani 1 1 d . . . . .
+N2 N 0.03579(10) 0.66456(6) 0.20138(6) 0.01006(9) Uani 1 1 d . . . . .
+C3 C 0.36124(12) 0.30779(7) 0.24335(6) 0.01065(10) Uani 1 1 d . . . . .
+C4 C 0.24797(14) 0.21194(7) 0.14389(7) 0.01348(11) Uani 1 1 d . . . . .
+H4 H 0.1233 0.2309 0.0861 0.016 Uiso 1 1 calc R U . . .
+C5 C 0.31882(15) 0.08842(7) 0.12989(8) 0.01680(13) Uani 1 1 d . . . . .
+H5 H 0.2427 0.0229 0.0622 0.020 Uiso 1 1 calc R U . . .
+C6 C 0.50047(16) 0.06066(8) 0.21464(8) 0.01871(14) Uani 1 1 d . . . . .
+H6 H 0.5497 -0.0236 0.2042 0.022 Uiso 1 1 calc R U . . .
+C7 C 0.61055(15) 0.15595(8) 0.31489(8) 0.01880(14) Uani 1 1 d . . . . .
+H7 H 0.7342 0.1366 0.3730 0.023 Uiso 1 1 calc R U . . .
+C8 C 0.53989(14) 0.27936(7) 0.33006(7) 0.01470(12) Uani 1 1 d . . . . .
+H8 H 0.6131 0.3441 0.3993 0.018 Uiso 1 1 calc R U . . .
+C9 C -0.14268(12) 0.59847(7) 0.26850(7) 0.01127(11) Uani 1 1 d . . . . .
+H9A H -0.1151 0.5066 0.2600 0.014 Uiso 1 1 calc R U . . .
+H9B H -0.3070 0.6022 0.2276 0.014 Uiso 1 1 calc R U . . .
+C10 C -0.12842(13) 0.65809(7) 0.40973(7) 0.01393(12) Uani 1 1 d . . . . .
+H10A H 0.0344 0.6520 0.4513 0.017 Uiso 1 1 calc R U . . .
+H10B H -0.2480 0.6087 0.4509 0.017 Uiso 1 1 calc R U . . .
+C11 C 0.03696(14) 0.87782(7) 0.33644(8) 0.01601(12) Uani 1 1 d . . . . .
+H11A H 0.0275 0.9699 0.3330 0.019 Uiso 1 1 calc R U . . .
+H11B H 0.2002 0.8695 0.3760 0.019 Uiso 1 1 calc R U . . .
+C12 C 0.00033(13) 0.79977(7) 0.20146(7) 0.01306(11) Uani 1 1 d . . . . .
+H12A H -0.1652 0.8049 0.1629 0.016 Uiso 1 1 calc R U . . .
+H12B H 0.1163 0.8365 0.1488 0.016 Uiso 1 1 calc R U . . .
+ 
+loop_
+ _atom_site_aniso_label
+ _atom_site_aniso_U_11
+ _atom_site_aniso_U_22
+ _atom_site_aniso_U_33
+ _atom_site_aniso_U_23
+ _atom_site_aniso_U_13
+ _atom_site_aniso_U_12
+S1 0.01275(7) 0.01245(7) 0.01211(7) 0.00518(5) 0.00445(5) 0.00334(5)
+C1 0.0087(2) 0.0093(2) 0.0085(2) 0.00176(18) -0.00002(18) 0.00092(18)
+O1 0.0156(2) 0.0147(2) 0.0100(2) 0.00054(17) -0.00007(17) 0.00414(18)
+N1 0.0122(2) 0.0091(2) 0.0088(2) 0.00205(17) 0.00164(17) 0.00260(17)
+S2 0.01782(8) 0.01728(8) 0.01446(8) -0.00106(6) 0.00527(6) 0.00486(6)
+C2 0.0091(2) 0.0111(3) 0.0102(2) 0.00317(19) 0.00076(19) 0.00162(19)
+N2 0.0101(2) 0.0092(2) 0.0112(2) 0.00195(17) 0.00248(17) 0.00154(17)
+C3 0.0114(2) 0.0106(2) 0.0109(2) 0.0034(2) 0.0022(2) 0.0023(2)
+C4 0.0157(3) 0.0112(3) 0.0137(3) 0.0035(2) 0.0007(2) 0.0005(2)
+C5 0.0216(3) 0.0105(3) 0.0182(3) 0.0027(2) 0.0023(3) 0.0009(2)
+C6 0.0221(3) 0.0128(3) 0.0230(4) 0.0050(3) 0.0044(3) 0.0065(3)
+C7 0.0196(3) 0.0178(3) 0.0208(3) 0.0058(3) 0.0000(3) 0.0088(3)
+C8 0.0153(3) 0.0151(3) 0.0144(3) 0.0036(2) -0.0002(2) 0.0051(2)
+C9 0.0091(2) 0.0129(3) 0.0118(3) 0.0022(2) 0.0020(2) 0.0003(2)
+C10 0.0139(3) 0.0169(3) 0.0113(3) 0.0022(2) 0.0028(2) 0.0028(2)
+C11 0.0175(3) 0.0127(3) 0.0168(3) -0.0010(2) 0.0037(2) 0.0014(2)
+C12 0.0159(3) 0.0099(3) 0.0144(3) 0.0027(2) 0.0036(2) 0.0039(2)
+ 
+_geom_special_details
+;
+ All esds (except the esd in the dihedral angle between two l.s. planes)
+ are estimated using the full covariance matrix.  The cell esds are taken
+ into account individually in the estimation of esds in distances, angles
+ and torsion angles; correlations between esds in cell parameters are only
+ used when they are defined by crystal symmetry.  An approximate (isotropic)
+ treatment of cell esds is used for estimating esds involving l.s. planes.
+;
+ 
+loop_
+ _geom_bond_atom_site_label_1
+ _geom_bond_atom_site_label_2
+ _geom_bond_distance
+ _geom_bond_site_symmetry_2
+ _geom_bond_publ_flag
+S1 C1 1.6866(7) . ?
+C1 N2 1.3302(9) . ?
+C1 N1 1.3995(9) . ?
+O1 C2 1.2180(8) . ?
+N1 C2 1.3913(9) . ?
+N1 H1 0.860(13) . ?
+S2 C11 1.8058(8) . ?
+S2 C10 1.8099(8) . ?
+C2 C3 1.4883(10) . ?
+N2 C12 1.4660(9) . ?
+N2 C9 1.4725(9) . ?
+C3 C8 1.3931(10) . ?
+C3 C4 1.3954(10) . ?
+C4 C5 1.3906(11) . ?
+C4 H4 0.9500 . ?
+C5 C6 1.3885(12) . ?
+C5 H5 0.9500 . ?
+C6 C7 1.3916(12) . ?
+C6 H6 0.9500 . ?
+C7 C8 1.3888(11) . ?
+C7 H7 0.9500 . ?
+C8 H8 0.9500 . ?
+C9 C10 1.5217(10) . ?
+C9 H9A 0.9900 . ?
+C9 H9B 0.9900 . ?
+C10 H10A 0.9900 . ?
+C10 H10B 0.9900 . ?
+C11 C12 1.5176(11) . ?
+C11 H11A 0.9900 . ?
+C11 H11B 0.9900 . ?
+C12 H12A 0.9900 . ?
+C12 H12B 0.9900 . ?
+ 
+loop_
+ _geom_angle_atom_site_label_1
+ _geom_angle_atom_site_label_2
+ _geom_angle_atom_site_label_3
+ _geom_angle
+ _geom_angle_site_symmetry_1
+ _geom_angle_site_symmetry_3
+ _geom_angle_publ_flag
+N2 C1 N1 118.23(6) . . ?
+N2 C1 S1 124.39(5) . . ?
+N1 C1 S1 117.32(5) . . ?
+C2 N1 C1 124.73(6) . . ?
+C2 N1 H1 114.2(9) . . ?
+C1 N1 H1 112.3(9) . . ?
+C11 S2 C10 96.37(3) . . ?
+O1 C2 N1 123.29(6) . . ?
+O1 C2 C3 123.01(6) . . ?
+N1 C2 C3 113.66(6) . . ?
+C1 N2 C12 120.79(6) . . ?
+C1 N2 C9 125.40(6) . . ?
+C12 N2 C9 113.35(5) . . ?
+C8 C3 C4 120.32(6) . . ?
+C8 C3 C2 117.94(6) . . ?
+C4 C3 C2 121.74(6) . . ?
+C5 C4 C3 119.55(7) . . ?
+C5 C4 H4 120.2 . . ?
+C3 C4 H4 120.2 . . ?
+C6 C5 C4 120.17(7) . . ?
+C6 C5 H5 119.9 . . ?
+C4 C5 H5 119.9 . . ?
+C5 C6 C7 120.15(7) . . ?
+C5 C6 H6 119.9 . . ?
+C7 C6 H6 119.9 . . ?
+C8 C7 C6 120.06(7) . . ?
+C8 C7 H7 120.0 . . ?
+C6 C7 H7 120.0 . . ?
+C7 C8 C3 119.72(7) . . ?
+C7 C8 H8 120.1 . . ?
+C3 C8 H8 120.1 . . ?
+N2 C9 C10 112.37(6) . . ?
+N2 C9 H9A 109.1 . . ?
+C10 C9 H9A 109.1 . . ?
+N2 C9 H9B 109.1 . . ?
+C10 C9 H9B 109.1 . . ?
+H9A C9 H9B 107.9 . . ?
+C9 C10 S2 112.15(5) . . ?
+C9 C10 H10A 109.2 . . ?
+S2 C10 H10A 109.2 . . ?
+C9 C10 H10B 109.2 . . ?
+S2 C10 H10B 109.2 . . ?
+H10A C10 H10B 107.9 . . ?
+C12 C11 S2 111.90(5) . . ?
+C12 C11 H11A 109.2 . . ?
+S2 C11 H11A 109.2 . . ?
+C12 C11 H11B 109.2 . . ?
+S2 C11 H11B 109.2 . . ?
+H11A C11 H11B 107.9 . . ?
+N2 C12 C11 110.98(6) . . ?
+N2 C12 H12A 109.4 . . ?
+C11 C12 H12A 109.4 . . ?
+N2 C12 H12B 109.4 . . ?
+C11 C12 H12B 109.4 . . ?
+H12A C12 H12B 108.0 . . ?
+ 
+_refine_diff_density_max    0.535
+_refine_diff_density_min   -0.282
+_refine_diff_density_rms    0.057
+
+_shelx_res_file
+;
+
+    .\Thiomorpholine.res created by SHELXL-2014/7
+
+TITL N-(thiomorpholine-4-carbothioyl)benzamide in  P-1 at 100 K
+REM  EC_KK_L1_K1_0m; K. Ketchemen, E. Carrillo, 01/2022
+CELL 0.71073 5.5869 10.6077 10.6794 100.135 94.915 95.358
+ZERR       2 0.0002  0.0003  0.0003   0.002  0.002  0.002
+LATT 1
+SFAC C H N O S
+UNIT 24 28 4 2 4
+SIZE 0.059 0.091 0.12
+TEMP -173
+L.S. 9
+BOND $H
+FMAP -2
+ACTA
+WGHT    0.030000    0.300000
+FVAR       0.91450
+S1    5    0.351450    0.675900    0.028064    11.00000    0.01275    0.01245 =
+         0.01211    0.00518    0.00445    0.00334
+C1    1    0.197802    0.608177    0.133103    11.00000    0.00875    0.00934 =
+         0.00855    0.00176   -0.00002    0.00092
+O1    4    0.309157    0.513084    0.363580    11.00000    0.01562    0.01472 =
+         0.00997    0.00054   -0.00007    0.00414
+N1    3    0.237373    0.482188    0.144649    11.00000    0.01221    0.00913 =
+         0.00883    0.00205    0.00164    0.00260
+H1    2    0.303002    0.443488    0.080825    11.00000    0.02033
+S2    5   -0.186447    0.825242    0.434343    11.00000    0.01782    0.01728 =
+         0.01446   -0.00106    0.00527    0.00486
+C2    1    0.299272    0.442751    0.259571    11.00000    0.00909    0.01109 =
+         0.01023    0.00317    0.00076    0.00162
+N2    3    0.035787    0.664555    0.201384    11.00000    0.01010    0.00923 =
+         0.01119    0.00195    0.00248    0.00154
+C3    1    0.361241    0.307787    0.243351    11.00000    0.01139    0.01060 =
+         0.01089    0.00344    0.00215    0.00233
+C4    1    0.247973    0.211935    0.143889    11.00000    0.01569    0.01119 =
+         0.01367    0.00352    0.00073    0.00047
+AFIX  43
+H4    2    0.123304    0.230930    0.086133    11.00000   -1.20000
+AFIX   0
+C5    1    0.318821    0.088420    0.129886    11.00000    0.02158    0.01050 =
+         0.01822    0.00273    0.00226    0.00090
+AFIX  43
+H5    2    0.242750    0.022861    0.062158    11.00000   -1.20000
+AFIX   0
+C6    1    0.500467    0.060663    0.214642    11.00000    0.02215    0.01282 =
+         0.02304    0.00505    0.00439    0.00646
+AFIX  43
+H6    2    0.549699   -0.023568    0.204164    11.00000   -1.20000
+AFIX   0
+C7    1    0.610554    0.155951    0.314894    11.00000    0.01959    0.01780 =
+         0.02079    0.00584    0.00005    0.00882
+AFIX  43
+H7    2    0.734163    0.136564    0.373018    11.00000   -1.20000
+AFIX   0
+C8    1    0.539891    0.279364    0.330059    11.00000    0.01528    0.01512 =
+         0.01437    0.00359   -0.00024    0.00507
+AFIX  43
+H8    2    0.613074    0.344127    0.399271    11.00000   -1.20000
+AFIX   0
+C9    1   -0.142675    0.598466    0.268502    11.00000    0.00909    0.01288 =
+         0.01180    0.00221    0.00195    0.00028
+AFIX  23
+H9A   2   -0.115081    0.506640    0.259976    11.00000   -1.20000
+H9B   2   -0.307024    0.602244    0.227561    11.00000   -1.20000
+AFIX   0
+C10   1   -0.128416    0.658095    0.409734    11.00000    0.01392    0.01695 =
+         0.01126    0.00219    0.00282    0.00284
+AFIX  23
+H10A  2    0.034377    0.652022    0.451285    11.00000   -1.20000
+H10B  2   -0.247952    0.608662    0.450887    11.00000   -1.20000
+AFIX   0
+C11   1    0.036956    0.877815    0.336443    11.00000    0.01751    0.01267 =
+         0.01678   -0.00099    0.00368    0.00144
+AFIX  23
+H11A  2    0.027531    0.969895    0.332996    11.00000   -1.20000
+H11B  2    0.200191    0.869524    0.376021    11.00000   -1.20000
+AFIX   0
+C12   1    0.000332    0.799768    0.201458    11.00000    0.01588    0.00986 =
+         0.01444    0.00271    0.00363    0.00389
+AFIX  23
+H12A  2   -0.165193    0.804914    0.162862    11.00000   -1.20000
+H12B  2    0.116254    0.836514    0.148795    11.00000   -1.20000
+AFIX   0
+HKLF 4
+
+REM  N-(thiomorpholine-4-carbothioyl)benzamide in  P-1 at 100 K
+REM R1 =  0.0266 for    5197 Fo > 4sig(Fo)  and  0.0335 for all    6001 data
+REM    158 parameters refined using      0 restraints
+
+END
+
+WGHT      0.0370      0.1559
+
+REM Highest difference peak  0.535,  deepest hole -0.282,  1-sigma level  0.057
+Q1    1   0.4640  0.2949  0.2845  11.00000  0.05    0.54
+Q2    1   0.4084  0.0727  0.1799  11.00000  0.05    0.51
+Q3    1   0.2853  0.1515  0.1423  11.00000  0.05    0.49
+Q4    1   0.5619  0.1140  0.2580  11.00000  0.05    0.47
+Q5    1   0.1186  0.6370  0.1807  11.00000  0.05    0.47
+Q6    1   0.3064  0.2635  0.1928  11.00000  0.05    0.47
+Q7    1   0.5663  0.2178  0.3318  11.00000  0.05    0.45
+Q8    1   0.2636  0.6442  0.0955  11.00000  0.05    0.44
+Q9    1   0.3359  0.3802  0.2556  11.00000  0.05    0.43
+Q10   1   0.2681  0.4691  0.2028  11.00000  0.05    0.43
+Q11   1   0.3036  0.4795  0.3139  11.00000  0.05    0.42
+Q12   1   0.0247  0.8410  0.2740  11.00000  0.05    0.42
+Q13   1  -0.1306  0.6336  0.3379  11.00000  0.05    0.41
+Q14   1   0.2044  0.5410  0.1466  11.00000  0.05    0.35
+Q15   1  -0.0176  0.6365  0.2254  11.00000  0.05    0.29
+Q16   1  -0.1334  0.8583  0.5194  11.00000  0.05    0.29
+Q17   1  -0.1893  0.8737  0.4198  11.00000  0.05   -0.28
+Q18   1   0.0243  0.7194  0.2079  11.00000  0.05    0.27
+Q19   1  -0.0961  0.8228  0.5038  11.00000  0.05    0.26
+Q20   1  -0.0589  0.8505  0.3804  11.00000  0.05    0.25
+;
+_shelx_res_checksum   79416

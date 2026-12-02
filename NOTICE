@@ -1,0 +1,88 @@
+Panchromium
+Copyright (c) 2026 Eduardo Carrillo-Aravena
+
+Licensed under the MIT licence (see LICENSE).
+
+Direct runtime dependencies. Licences were read from the metadata of the
+installed versions on 2026-12-02, for version 0.1.1 (see the "Verified" column);
+re-check them before each release, because projects can change licence between
+versions.
+
+  Package        Licence                             Verified   Use
+  gemmi          MPL-2.0                             0.7.5      CIF parsing and symmetry
+  NumPy          BSD-3-Clause (plus 0BSD, MIT,       2.5.5      arrays
+                 Zlib, CC0-1.0 for bundled parts)
+  SciPy          BSD-3-Clause                        1.18.1     neighbour search, convex hulls
+  PyVista        MIT                                 0.49.3     3D rendering
+  pyvistaqt      MIT                                 0.14.1     PyVista in a Qt window
+  VTK            BSD-3-Clause                        9.7.2      3D rendering (via PyVista)
+  PySide6        LGPL-3.0-only OR GPL-2.0-only       6.12.1     desktop interface
+                 OR GPL-3.0-only
+
+Python 3.11 cannot use the NumPy and SciPy versions above, so it installs
+NumPy 2.4.6 (same licence terms) and SciPy 1.17.1 (BSD-3-Clause).
+
+These packages bring their own dependencies, each under its own licence. PyVista,
+for example, brings matplotlib, Pillow and pooch.
+
+Development only: pytest (MIT, 9.2.0). Building the Windows downloads only:
+PyInstaller (GPL-2.0 with an exception that allows shipping the programs it
+builds under any licence) and Inno Setup (its own free licence); neither is part
+of Panchromium.
+
+Notes on the licences above
+  - PySide6 is used under the LGPL-3.0 option. Panchromium imports it as a
+    separate, replaceable library and does not modify or copy it.
+  - gemmi (MPL-2.0) is used unmodified. If you modify gemmi files and
+    distribute them, those files stay under MPL-2.0.
+  - No GPL-only dependency is used, so the MIT licence of Panchromium is not
+    affected.
+
+The Windows downloads (Setup.exe and portable zip)
+  They contain Python and every library Panchromium needs, unmodified. Each
+  library's licence, and Python's, is in the third-party-licenses folder next to
+  Panchromium.exe, with a list of the versions inside (README.txt there). All of
+  them are permissive (MIT, BSD, Apache-2.0, MPL-2.0, PSF and similar) except Qt
+  and PySide6 (PySide6-Essentials), used under the LGPL-3.0:
+    - Qt and PySide6 are kept as separate files, in the PySide6 and shiboken6
+      folders inside the _internal folder (Qt6*.dll, *.pyd and the plugins),
+      so you can replace them with your own build of the same version.
+    - Their source code is available from https://download.qt.io/official_releases/
+      (Qt) and https://code.qt.io/cgit/pyside/pyside-setup.git/ (PySide6).
+    - The source code of Panchromium itself, and the recipe that makes the
+      downloads (packaging/), are published with each release.
+
+Blender is not a dependency: the exported script runs inside Blender (GPL)
+and Panchromium never imports bpy. The exported file is generated output and
+is yours to use under any terms.
+
+Data sources
+  Covalent radii (panchromium/core/elements.py): the values follow
+    B. Cordero, V. Gómez, A. E. Platero-Prats, M. Revés, J. Echeverría,
+    E. Cremades, F. Barragán, S. Alvarez, "Covalent radii revisited",
+    Dalton Trans. 2008, 2832-2838, doi:10.1039/B801115J.
+    The paper stops at curium; elements past it take their radius from gemmi.
+    Deuterium uses the values for hydrogen.
+  Van der Waals radii (space-filling model): taken as they are from gemmi's
+    element table (Element.vdw_r, gemmi 0.7.5). Elements without a value get 2.0 Å.
+  Most element colours follow the common Jmol / CPK-style colour convention. The values
+    have not been compared entry by entry against the Jmol colour table.
+
+Test structures (tests/, not part of the Windows downloads)
+  Hand-written for the tests, not copies from any database: NaCl.cif,
+    rutile.cif, adp_monoclinic.cif, occupancy_*.cif.
+  The author's own published structures (the embedded reflection data removed):
+      Bi12Rh3Cu2I5.cif          doi:10.25505/fiz.icsd.cc27tbhx
+      Bi9Cu8I13_100K.cif        doi:10.25505/fiz.icsd.cc2m1cqs
+      a-Na2[Y(BO3)(OH)2].cif    doi:10.5517/ccdc.csd.cc2kf4jp
+      GIKBUB.cif                a lead(II) bis(N-(thiomorpholine-4-carbothioyl)benzamidate) complex
+      GIKCAI.cif                its ligand, N-(thiomorpholine-4-carbothioyl)benzamide
+  From the Crystallography Open Database (https://www.crystallography.net/),
+    whose data are in the public domain; kept as downloaded:
+      ethylene_cod.cif          COD 5900009. C. W. Bunn, "The crystal structure
+                                of ethylene", Trans. Faraday Soc. 1944, 40, 23-25,
+                                doi:10.1039/tf9444000023
+      anthracene_cod.cif        COD 5000168. C. P. Brock, J. D. Dunitz,
+                                "Temperature dependence of thermal motion in
+                                crystalline anthracene", Acta Cryst. B 1990, 46,
+                                795-806, doi:10.1107/S0108768190008382
